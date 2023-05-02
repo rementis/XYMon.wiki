@@ -1,0 +1,1 @@
+These scripts were used primarily on Solaris 11 and 10, also some Red Hat linux.
